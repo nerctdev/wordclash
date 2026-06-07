@@ -1,0 +1,26 @@
+{
+  "name": "WordClash",
+  "short_name": "WordClash",
+  "description": "Multilingual word battle game",
+  "start_url": "/wordclash/",
+  "display": "standalone",
+  "background_color": "#0a0015",
+  "theme_color": "#0a0015",
+  "orientation": "portrait",
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/wordclash/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/wordclash/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
